@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O nama – SportFON</title>
+  <meta name="description" content="Istorija i osnovne informacije o studentskoj sportskoj organizaciji SportFON.">
+  <link rel="icon" href="assets/img/logo.png" type="image/png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Preskoči na sadržaj</a>
+
+  <!-- ===================== NAVIGACIJA ===================== -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Glavna navigacija">
+      <a href="index.html" class="navbar__logo" aria-label="SportFON – početna strana">
+        <img src="assets/img/logo.png" alt="SportFON logo" width="574" height="371">
+      </a>
+
+      <button class="navbar__burger" type="button" aria-label="Otvori meni" aria-controls="nav-menu" aria-expanded="false">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+
+      <div class="navbar__menu" id="nav-menu">
+        <button class="navbar__close" type="button" aria-label="Zatvori meni">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+
+        <ul class="navbar__links">
+          <li><a href="index.html" class="navbar__link">Početna</a></li>
+          <li><a href="o-nama.html" class="navbar__link" aria-current="page">O nama</a></li>
+          <li class="navbar__dropdown">
+            <button class="navbar__link navbar__dropdown-toggle" type="button" aria-expanded="false" aria-controls="teams-menu">
+              Timovi
+              <svg class="navbar__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <ul class="navbar__dropdown-menu" id="teams-menu">
+              <li><a href="tim-rukomet-muski.html" class="navbar__dropdown-link">Muški rukomet</a></li>
+              <li><a href="tim-rukomet-zenski.html" class="navbar__dropdown-link">Ženski rukomet</a></li>
+              <li><a href="tim-kosarka-muska.html" class="navbar__dropdown-link">Muška košarka</a></li>
+              <li><a href="tim-kosarka-zenska.html" class="navbar__dropdown-link">Ženska košarka</a></li>
+              <li><a href="tim-futsal-muski.html" class="navbar__dropdown-link">Muški futsal</a></li>
+              <li><a href="tim-futsal-zenski.html" class="navbar__dropdown-link">Ženski futsal</a></li>
+              <li><a href="tim-odbojka-muska.html" class="navbar__dropdown-link">Muška odbojka</a></li>
+              <li><a href="tim-odbojka-zenska.html" class="navbar__dropdown-link">Ženska odbojka</a></li>
+              <li><a href="tim-fudbal-muski.html" class="navbar__dropdown-link">Muški fudbal</a></li>
+            </ul>
+          </li>
+          <li><a href="galerija.html" class="navbar__link">Galerija</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="nav-overlay"></div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">O nama</span>
+        <h1>Upoznajte SportFON</h1>
+        <p>Studentska sportska organizacija Fakulteta organizacionih nauka.</p>
+      </div>
+    </section>
+
+    <!-- ===================== KO SMO MI ===================== -->
+    <section class="section">
+      <div class="container split">
+        <div class="split__text">
+          <span class="eyebrow">Ko smo mi</span>
+          <h2>Zajednica studenata sportista</h2>
+          <p>[Opšti opis organizacije: čime se bavi, koga okuplja i koji su njeni ciljevi – zameniti pravim tekstom.]</p>
+          <p>[Dodatni pasus: kako izgleda članstvo, treninzi, takmičenja, saradnja sa fakultetom.]</p>
+        </div>
+        <div class="split__media">
+          <img src="assets/img/placeholder.svg" alt="Zajednička fotografija članova SportFON-a" width="800" height="600" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ISTORIJA ===================== -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Istorija</span>
+          <h2>Naš put</h2>
+          <p>Najvažniji trenuci od osnivanja do danas.</p>
+        </div>
+
+        <!-- PRIVREMENO: zameniti pravim godinama i događajima -->
+        <ol class="timeline">
+          <li class="timeline__item">
+            <span class="timeline__year">[Godina]</span>
+            <h3>Osnivanje organizacije</h3>
+            <p>[Opis kako je i zašto organizacija nastala.]</p>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__year">[Godina]</span>
+            <h3>Formiranje prvih timova</h3>
+            <p>[Opis događaja.]</p>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__year">[Godina]</span>
+            <h3>Prvi veliki uspeh</h3>
+            <p>[Opis događaja.]</p>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__year">Danas</span>
+            <h3>SportFON danas</h3>
+            <p>[Opis trenutnog stanja organizacije.]</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== VREDNOSTI ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Vrednosti</span>
+          <h2>Šta nas pokreće</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="card card--text">
+            <div class="card__icon" aria-hidden="true">&#9733;</div>
+            <h3>Zajedništvo</h3>
+            <p>[Kratak opis vrednosti.]</p>
+          </article>
+          <article class="card card--text">
+            <div class="card__icon" aria-hidden="true">&#9878;</div>
+            <h3>Fer plej</h3>
+            <p>[Kratak opis vrednosti.]</p>
+          </article>
+          <article class="card card--text">
+            <div class="card__icon" aria-hidden="true">&#9650;</div>
+            <h3>Posvećenost</h3>
+            <p>[Kratak opis vrednosti.]</p>
+          </article>
+          <article class="card card--text">
+            <div class="card__icon" aria-hidden="true">&#9829;</div>
+            <h3>Zdrav život</h3>
+            <p>[Kratak opis vrednosti.]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== OSNOVNE INFORMACIJE ===================== -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Informacije</span>
+          <h2>Osnovni podaci</h2>
+        </div>
+
+        <!-- PRIVREMENO: proveriti i dopuniti podatke -->
+        <dl class="info-list">
+          <div class="info-list__item">
+            <dt>Osnovana</dt>
+            <dd>[Godina osnivanja]</dd>
+          </div>
+          <div class="info-list__item">
+            <dt>Fakultet</dt>
+            <dd>Fakultet organizacionih nauka, Univerzitet u Beogradu</dd>
+          </div>
+          <div class="info-list__item">
+            <dt>Adresa</dt>
+            <dd>[Adresa]</dd>
+          </div>
+          <div class="info-list__item">
+            <dt>Broj članova</dt>
+            <dd>[Broj]</dd>
+          </div>
+          <div class="info-list__item">
+            <dt>Sportovi</dt>
+            <dd>Rukomet, košarka, futsal, odbojka, fudbal</dd>
+          </div>
+          <div class="info-list__item">
+            <dt>Kontakt</dt>
+            <dd><a href="mailto:kontakt@example.com">kontakt@example.com</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FUTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo" aria-label="SportFON – početna strana">
+          <img src="assets/img/logo.png" alt="SportFON logo" width="574" height="371">
+        </a>
+        <p>Studentska sportska organizacija Fakulteta organizacionih nauka, Univerzitet u Beogradu.</p>
+      </div>
+
+      <div>
+        <h2 class="footer__title">Stranice</h2>
+        <ul class="footer__links">
+          <li><a href="index.html">Početna</a></li>
+          <li><a href="o-nama.html">O nama</a></li>
+          <li><a href="galerija.html">Galerija</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer__title">Timovi</h2>
+        <ul class="footer__links footer__links--cols">
+          <li><a href="tim-rukomet-muski.html">Muški rukomet</a></li>
+          <li><a href="tim-rukomet-zenski.html">Ženski rukomet</a></li>
+          <li><a href="tim-kosarka-muska.html">Muška košarka</a></li>
+          <li><a href="tim-kosarka-zenska.html">Ženska košarka</a></li>
+          <li><a href="tim-futsal-muski.html">Muški futsal</a></li>
+          <li><a href="tim-futsal-zenski.html">Ženski futsal</a></li>
+          <li><a href="tim-odbojka-muska.html">Muška odbojka</a></li>
+          <li><a href="tim-odbojka-zenska.html">Ženska odbojka</a></li>
+          <li><a href="tim-fudbal-muski.html">Muški fudbal</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer__title">Kontakt</h2>
+        <ul class="footer__links">
+          <!-- PRIVREMENO: zameniti pravim linkovima -->
+          <li><a href="mailto:kontakt@example.com">kontakt@example.com</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span data-year>2026</span> SportFON. Sva prava zadržana.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
