@@ -258,7 +258,7 @@ p {
 .navbar__dropdown-menu {
 	position: absolute;
 	top: calc(100% + 0.5rem);
-	left: 50%;
+	right: 0; /* poravnat uz desnu ivicu dugmeta da ne izlazi van ekrana */
 	display: grid;
 	grid-template-columns: repeat(2, minmax(170px, 1fr));
 	gap: 0.15rem 0.5rem;
@@ -270,7 +270,7 @@ p {
 	box-shadow: var(--shadow-md);
 	opacity: 0;
 	visibility: hidden;
-	transform: translate(-50%, 8px);
+	transform: translateY(8px);
 	transition:
 		opacity var(--transition),
 		transform var(--transition),
@@ -308,7 +308,7 @@ p {
 .navbar__dropdown.is-open .navbar__dropdown-menu {
 	opacity: 1;
 	visibility: visible;
-	transform: translate(-50%, 0);
+	transform: translateY(0);
 }
 
 .navbar__dropdown.is-open .navbar__chevron {
@@ -320,7 +320,7 @@ p {
 	.navbar__dropdown:hover .navbar__dropdown-menu {
 		opacity: 1;
 		visibility: visible;
-		transform: translate(-50%, 0);
+		transform: translateY(0);
 	}
 
 	.navbar__dropdown:hover .navbar__chevron {
@@ -592,7 +592,7 @@ p {
 /* ---------- Kartice ---------- */
 .card-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
 	gap: 1.5rem;
 }
 
@@ -870,7 +870,7 @@ p {
 /* ---------- O nama: osnovne informacije ---------- */
 .info-list {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+	grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
 	gap: 1.5rem;
 	margin: 0;
 }

@@ -168,7 +168,77 @@
         </ul>
       </div>
     </section>
+    <!-- ===================== ARHIVA ===================== -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Arhiva</h2>
+        </div>
+
+        <!-- Za svaku sliku: promeniti src i alt. Opciono, data-full="..." za veću verziju slike. -->
+        <ul class="gallery-grid">
+          <li><button class="gallery-item" type="button" aria-label="Uvećaj sliku 1"><img src="assets/img/placeholder.svg" alt="Arhiva – fotografija 1" width="800" height="600" loading="lazy"></button></li>
+          <li><button class="gallery-item" type="button" aria-label="Uvećaj sliku 2"><img src="assets/img/placeholder.svg" alt="Arhiva – fotografija 2" width="800" height="600" loading="lazy"></button></li>
+          <li><button class="gallery-item" type="button" aria-label="Uvećaj sliku 3"><img src="assets/img/placeholder.svg" alt="Arhiva – fotografija 3" width="800" height="600" loading="lazy"></button></li>
+          <li><button class="gallery-item" type="button" aria-label="Uvećaj sliku 4"><img src="assets/img/placeholder.svg" alt="Arhiva – fotografija 4" width="800" height="600" loading="lazy"></button></li>
+          <li><button class="gallery-item" type="button" aria-label="Uvećaj sliku 5"><img src="assets/img/placeholder.svg" alt="Arhiva – fotografija 5" width="800" height="600" loading="lazy"></button></li>
+          <li><button class="gallery-item" type="button" aria-label="Uvećaj sliku 6"><img src="assets/img/placeholder.svg" alt="Arhiva – fotografija 6" width="800" height="600" loading="lazy"></button></li>
+        </ul>
+      </div>
+    </section>
   </main>
+
+  <!-- Uvećan prikaz slike (arhiva) -->
+  <dialog class="lightbox" aria-label="Uvećan prikaz slike">
+    <div class="lightbox__stage">
+      <img class="lightbox__img" src="" alt="" />
+      <p class="lightbox__caption"></p>
+    </div>
+    <button
+      class="lightbox__btn lightbox__close"
+      type="button"
+      aria-label="Zatvori">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </svg>
+    </button>
+    <button
+      class="lightbox__btn lightbox__prev"
+      type="button"
+      aria-label="Prethodna slika">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true">
+        <path d="M15 6l-6 6 6 6" />
+      </svg>
+    </button>
+    <button
+      class="lightbox__btn lightbox__next"
+      type="button"
+      aria-label="Sledeća slika">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true">
+        <path d="M9 6l6 6-6 6" />
+      </svg>
+    </button>
+  </dialog>
 
   <!-- ===================== FUTER ===================== -->
   <footer class="site-footer">
@@ -222,5 +292,6 @@
   </footer>
 
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/gallery.js"></script>
 </body>
 </html>
