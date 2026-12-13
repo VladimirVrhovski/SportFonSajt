@@ -464,7 +464,7 @@ p {
    Sekcije – opšte
    ========================================================================== */
 .section {
-	padding: 5rem 0;
+	padding: 5rem 1rem;
 }
 
 .section--alt {
@@ -505,12 +505,10 @@ p {
 	padding: 4rem 0;
 	text-align: center;
 	color: var(--color-white);
-	/* Za pozadinsku fotografiju dodati: , url("../img/hero.jpg") center / cover */
-	background: linear-gradient(
-		135deg,
-		rgba(0, 52, 90, 0.96),
-		rgba(10, 90, 150, 0.85)
-	);
+	/* Poluprovidni plavi sloj preko fotografije da bi tekst bio čitljiv */
+	background:
+		linear-gradient(135deg, rgba(0, 52, 90, 0.82), rgba(10, 90, 150, 0.65)),
+		url("../img/sfLanding-web.jpg") center 55% / cover;
 }
 
 .hero h1 {
@@ -968,6 +966,41 @@ p {
 	}
 }
 
+/* ---------- Tim: igrači ---------- */
+.players {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 1.5rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.players > li {
+	flex: 0 0 150px;
+}
+
+.player {
+	margin: 0;
+	text-align: center;
+}
+
+.player img {
+	width: 100%;
+	aspect-ratio: 4 / 5;
+	object-fit: cover;
+	object-position: center 20%;
+	border-radius: var(--radius);
+	box-shadow: var(--shadow-sm);
+}
+
+.player__name {
+	margin-top: 0.75rem;
+	color: var(--color-primary);
+	font-weight: 700;
+}
+
 /* ---------- Partneri (početna) ---------- */
 .partners {
 	display: grid;
@@ -1005,7 +1038,7 @@ p {
 	display: grid;
 	grid-template-columns: 1.4fr 0.8fr 1.2fr 1fr;
 	gap: 2.5rem;
-	padding: 4rem 0 3rem;
+	padding: 4rem 2rem 3rem;
 }
 
 /* Logo je taman, pa u tamnom futeru stoji na beloj podlozi */
