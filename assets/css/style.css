@@ -518,7 +518,7 @@ p {
 .hero h1 span,
 .hero .eyebrow,
 .page-hero .eyebrow {
-	color: var(--brand-yellow);
+	color: var(--brand-magenta);
 }
 
 .hero__text {
