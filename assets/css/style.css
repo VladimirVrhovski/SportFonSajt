@@ -511,6 +511,15 @@ p {
 		url("../img/sfLanding-web.jpg") center 55% / cover;
 }
 
+/* Na širokim ekranima slika je mnogo viša od hero sekcije: pomeri je 150px naniže da se vidi više vrha */
+@media (min-width: 1024px) {
+	.hero {
+		background-position:
+			center,
+			center calc(55% + 100px);
+	}
+}
+
 .hero h1 {
 	color: var(--color-white);
 }
@@ -617,6 +626,39 @@ p {
 	width: 100%;
 	aspect-ratio: 4 / 3;
 	object-fit: cover;
+}
+
+/* Dve slike (muški / ženski tim) jedna preko druge; gornja se pojavljuje i nestaje na svakih 5s */
+.card__media--fade {
+	position: relative;
+}
+
+.card__media--fade .card__img + .card__img {
+	position: absolute;
+	inset: 0;
+	height: 100%;
+	animation: card-fade 10s ease-in-out infinite;
+}
+
+@keyframes card-fade {
+	0%,
+	45% {
+		opacity: 0;
+	}
+	50%,
+	95% {
+		opacity: 1;
+	}
+	100% {
+		opacity: 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.card__media--fade .card__img + .card__img {
+		animation: none;
+		opacity: 0;
+	}
 }
 
 .card__body {
@@ -978,7 +1020,7 @@ p {
 }
 
 .players > li {
-	flex: 0 0 150px;
+	flex: 0 0 min(150px, calc(50% - 0.75rem)); /* uvek bar 2 u redu na uskim ekranima */
 }
 
 .player {
@@ -999,6 +1041,13 @@ p {
 	margin-top: 0.75rem;
 	color: var(--color-primary);
 	font-weight: 700;
+}
+
+.player__role {
+	display: block;
+	color: var(--color-muted);
+	font-size: 0.9rem;
+	font-weight: 400;
 }
 
 /* ---------- Partneri (početna) ---------- */
