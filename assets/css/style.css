@@ -637,7 +637,7 @@ p {
 	position: absolute;
 	inset: 0;
 	height: 100%;
-	animation: card-fade 10s ease-in-out infinite;
+	animation: card-fade 8s ease-in-out infinite;
 }
 
 @keyframes card-fade {
